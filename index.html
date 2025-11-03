@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My First Web Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+      <h1>Welcome to My Web Form</h1>
+      <p>Please fill out the information below and submit the form.</p>
+    </header>
+  <form method="POST" action="https://jkorpela.fi/cgi-bin/echo.cgi" target="cgi-result">
+    <fieldset>
+      <legend>Name Information</legend>
+
+      <label for="firstName">First Name:</label>
+      <input type="text" name="firstName" placeholder="Please type first name here" id="firstName" required>
+
+      <label for="lastName">Last Name:</label>
+      <input type="text" name="lastName" placeholder="Please type last name here" id="lastName" required>
+    </fieldset>
+
+    <fieldset>
+      <legend>Contact Information</legend>
+
+      <label for="email">Email:</label>
+      <input type="email" name="email" placeholder="Please type your email here" id="email" required>
+
+      <label for="telephone">Phone:</label>
+      <input type="tel" name="telephone" placeholder="Please type your phone number here" id="telephone">
+</fieldset>
+<fieldset>
+  <legend>Date Information:</legend>
+  <label for="dob">Date of Birth:</label>
+  <input type="date" name="dob" required id="dob"><br>
+  <label for="today">Today's Date:</label>
+  <input type="date" name="today" value="auto" id="today"><br>
+</fieldset>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
